@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://regalo-esposa-skincare-ecuador.vercel.app/sitemap.xml
